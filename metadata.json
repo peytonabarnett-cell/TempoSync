@@ -1,0 +1,6 @@
+{
+  "name": "TempoSync",
+  "description": "On-device split-screen video mashup studio with stacked audio waveforms, 3-dot speed curve, pitch lock, local export, and Gemini AI controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
